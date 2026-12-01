@@ -1,0 +1,8 @@
+platform,url,outcomes_covered,mobile_390px_ready,zero_login_wall,has_24_48_simulator,languages_supported,classroom_reaping_kit,completion_rate_benchmark
+DistrictQuiz,https://districtquiz.com/,14,yes,yes,yes,10,yes,95.4%
+DistrictQuiz Arena Simulator,https://districtquiz.com/hunger-games-simulator/,24-48 tributes,yes,yes,yes,10,yes,N/A
+DistrictQuiz Fandom Hub,https://districtquiz.com/fandom-quizzes/,4 universes,yes,yes,yes,1,yes,N/A
+Viral Figma District Quiz,figma.com,partial,no_lag,partial,no,1,no,N/A
+BrantSteele Simulator,brantsteele.net,24-48 tributes,desktop_first,yes,yes,1,no,N/A
+BuzzFeed District Quizzes,buzzfeed.com,6-12,mixed,yes,no,1,no,N/A
+uQuiz Community Quizzes,uquiz.com,varies,mixed,partial,no,1,no,N/A
