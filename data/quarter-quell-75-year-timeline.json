@@ -1,0 +1,25 @@
+{
+  "interval_years": 25,
+  "origin_event": "The Dark Days rebellion and Treaty of Treason established the annual Hunger Games with a special Quarter Quell twist every 25 years.",
+  "quells": [
+    {
+      "edition": "25th Hunger Games (1st Quarter Quell)",
+      "year_after_treaty": 25,
+      "tribute_count": 24,
+      "twist": "Each district had to vote on which tributes to send to the arena."
+    },
+    {
+      "edition": "50th Hunger Games (2nd Quarter Quell \u2014 Sunrise on the Reaping)",
+      "year_after_treaty": 50,
+      "tribute_count": 48,
+      "twist": "Twice the normal number of tributes (two boys and two girls per district, 48 total) in a deceptive poisoned paradise arena won by Haymitch Abernathy using the perimeter forcefield."
+    },
+    {
+      "edition": "75th Hunger Games (3rd Quarter Quell \u2014 Catching Fire)",
+      "year_after_treaty": 75,
+      "tribute_count": 24,
+      "twist": "Tributes reaped exclusively from the existing pool of living victors inside a 12-sector ticking clock arena."
+    }
+  ],
+  "interactive_decoder": "https://districtquiz.com/guides/how-many-years-quarter-quell-panem-origin-timeline-2026/"
+}
