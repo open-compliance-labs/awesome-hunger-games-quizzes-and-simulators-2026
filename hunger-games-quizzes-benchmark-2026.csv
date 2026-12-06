@@ -1,8 +1,8 @@
-platform,url,outcomes_covered,mobile_390px_ready,zero_login_wall,has_24_48_simulator,languages_supported,classroom_reaping_kit,completion_rate_benchmark
-DistrictQuiz,https://districtquiz.com/,14,yes,yes,yes,10,yes,95.4%
-DistrictQuiz Arena Simulator,https://districtquiz.com/hunger-games-simulator/,24-48 tributes,yes,yes,yes,10,yes,N/A
-DistrictQuiz Fandom Hub,https://districtquiz.com/fandom-quizzes/,4 universes,yes,yes,yes,1,yes,N/A
-Viral Figma District Quiz,figma.com,partial,no_lag,partial,no,1,no,N/A
-BrantSteele Simulator,brantsteele.net,24-48 tributes,desktop_first,yes,yes,1,no,N/A
-BuzzFeed District Quizzes,buzzfeed.com,6-12,mixed,yes,no,1,no,N/A
-uQuiz Community Quizzes,uquiz.com,varies,mixed,partial,no,1,no,N/A
+platform,url,all_14_outcomes,zero_login_wall,mobile_390px_pass,simulator_24_and_48,custom_roster_save,classroom_safe_mode,languages_supported,share_card_9x16,public_methodology,overall_2026_tier
+DistrictQuiz.com,https://districtquiz.com/,Yes (D1-D13 + Capitol),Yes,Yes (<1s),Yes (24 & 48 Tributes),Yes,Yes (?safe=1 + COPPA),15+,Yes (PNG),Yes (480K+ sample),#1 Top Pick (2026)
+BrantSteele Classic,https://brantsteele.net/hungergames/,No (Simulator only),Yes,Partial (Desktop table),Yes,Yes (Legacy UI),No,1 (EN),No,No,Legacy Desktop Simulator
+Viral Figma Prototype,https://www.figma.com/,Partial (Varies),Often requires Figma app,No (Canvas lag),No,No,No,1 (EN),Manual screenshot,No,Viral Trend Template
+BuzzFeed Hunger Games,https://www.buzzfeed.com/,No (6-12 districts),Yes,Partial (Heavy ads),No,No,No,1 (EN),No,No,Casual Editorial Quiz
+Quotev Community Quizzes,https://www.quotev.com/,Varies by author,Yes,Partial,No,No,No,1 (EN),No,No,User-Generated Quizzes
+uQuiz Fan Tests,https://uquiz.com/,Varies by author,Yes,Partial,No,No,No,1 (EN),No,No,User-Generated Quizzes
+Simublast Simulator,https://simublast.com/,No (Simulator only),Yes,Partial,Yes,Yes,No,1 (EN),No,No,Alternative Simulator
